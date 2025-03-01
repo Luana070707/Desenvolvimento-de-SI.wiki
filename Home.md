@@ -80,6 +80,10 @@ Esse caso de uso permite que o sistema notifique os usuários sempre que uma apl
 
 __*9*. Diagrama de Caso de Uso UML__
 
+![diagramaA](https://github.com/user-attachments/assets/228db6d2-5328-4fd4-a471-0a4f018c7ec7)
+
+
+
 
 
 
