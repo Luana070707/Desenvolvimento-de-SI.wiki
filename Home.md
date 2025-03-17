@@ -42,7 +42,7 @@ A necessidade de um monitoramento eficiente em serviços de computação em nuve
 - **Vulnerabilidades de segurança** que podem expor dados sensíveis;
 - **Dificuldade na identificação de gargalos de desempenho**.
 
-Portanto, um sistema como o **TG1** se torna essencial para auxiliar empresas na **prevenção de falhas, otimização de recursos e manutenção da segurança operacional**.
+Portanto, um sistema como a **Cloud** se torna essencial para auxiliar empresas na **prevenção de falhas, otimização de recursos e manutenção da segurança operacional**.
 
 ---
 
