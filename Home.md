@@ -1,115 +1,106 @@
 # Sumário
 
-[Introdução](Introdução)
+- [[Introdução]](#introducao)
+- [[Oportunidade percebida]](#oportunidade-percebida)
+- [[Justificativa]](#justificativa)
+- [[Descrição do Produto]](#descricao-do-produto)
+- [[Clientes, Usuários e Demais Envolvidos]](#clientes-usuarios-e-demais-envolvidos)
+- [[Critérios de Qualidade]](#criterios-de-qualidade)
+- [[Especificação dos Casos de Uso]](#especificacao-dos-casos-de-uso)
+- [[Resumo dos Casos de Uso]](#resumo-dos-casos-de-uso)
+- [[Diagrama de Caso de Uso]](#diagrama-de-caso-de-uso)
 
-[Oportunidade_percebida](Oportunidade_percebida)
+---
 
-[Justficativa](Justificativa)
+## 1. Introdução
 
-[ Descrição_do_Produto]( Descrição_do_Produto)
+O crescimento do uso de **computação em nuvem** tem impulsionado a digitalização de serviços em diversos setores, desde pequenas empresas até corporações globais. No entanto, a complexidade dos sistemas em nuvem também trouxe desafios significativos para o **monitoramento do desempenho, disponibilidade e segurança** das aplicações.
 
-[Clientes,_Usuários_e_Demais_Envolvidos](Clientes,_Usuários_e_Demais_Envolvidos)
+Pensando nisso, o **TG1 - Monitoramento de Serviços em Nuvem** surge como uma solução essencial para empresas que desejam garantir a qualidade de suas aplicações e prevenir problemas que possam afetar sua operação e a satisfação dos clientes.
 
-[Critérios_de_Qualidade](Critérios_de_Qualidade)
+Nosso sistema visa fornecer **um ambiente integrado de monitoramento**, que permita aos desenvolvedores e equipes de TI acompanhar o consumo de recursos computacionais, verificar a performance de suas aplicações em tempo real e receber alertas automáticos quando algum problema for detectado.
 
-[Especificação_dos_Casos_de_Uso](Especificação_dos_Casos_de_Uso)
+---
 
-[Resumo_dos_Casos_de_Uso](Resumo_dos_Casos_de_Uso)
+## 2. Oportunidade Percebida
 
-[ Diagrama_de_Caso_de_Uso]( Diagrama_de_Caso_de_Uso)
+A confiabilidade dos serviços em nuvem é fundamental para a continuidade dos negócios que dependem desses recursos. **Muitas empresas enfrentam dificuldades em monitorar suas aplicações, somente percebendo falhas quando já impactaram os usuários finais**. Essa falta de visibilidade pode resultar em perda de receita, danos à reputação e até mesmo falhas de segurança.
 
+De acordo com relatórios do setor, **mais de 70% das falhas em aplicações na nuvem poderiam ser evitadas se houvesse um monitoramento eficaz**. Além disso, o alto consumo de recursos pode gerar custos inesperados para as empresas, tornando essencial o uso de ferramentas que permitam uma gestão mais eficiente.
 
-__*TG1* - *Monitoramento* *de* *Serviços* *Nuvem*__ 
+O **TG1 - Monitoramento de Serviços em Nuvem** tem como objetivo solucionar essa lacuna, oferecendo uma plataforma intuitiva e eficaz para rastrear e analisar o desempenho dos sistemas, garantindo maior previsibilidade e controle.
 
+---
 
+## 3. Justificativa
 
-__*1*. O problema ou oportunidade percebida:__
+A necessidade de um monitoramento eficiente em serviços de computação em nuvem cresce à medida que mais organizações migram suas aplicações e infraestruturas para essa tecnologia. A ausência de um controle eficaz pode resultar em:
 
-As empresas e desenvolvedores que utilizam computação em nuvem enfrentam dificuldades para monitorar o desempenho de suas aplicações. Muitas vezes, falhas como consumo excessivo de recursos, lentidão ou indisponibilidade só são percebidas quando os usuários reclamam.
+- **Interrupções inesperadas** que afetam a experiência do usuário final;
+- **Gastos excessivos** com recursos computacionais não otimizados;
+- **Vulnerabilidades de segurança** que podem expor dados sensíveis;
+- **Dificuldade na identificação de gargalos de desempenho**.
 
-__*2*. A razão ou justificativa para esta demanda:__
+Portanto, um sistema como o **TG1** se torna essencial para auxiliar empresas na **prevenção de falhas, otimização de recursos e manutenção da segurança operacional**.
 
-Um sistema que monitora serviços na nuvem pode ajudar empresas a identificar problemas rapidamente, garantindo que suas aplicações funcionem corretamente. Isso evita prejuízos e melhora a experiência dos usuários.
+---
 
-__*3*. Descrição do produto de Software que será produzido:__
+## 4. Descrição do Produto
 
-O sistema será uma plataforma online que acompanha o status das aplicações hospedadas na nuvem. Ele coletará informações como consumo de CPU, uso de memória e tempo de resposta, exibindo esses dados em gráficos. Além disso, enviará alertas quando algum serviço apresentar problemas.
+O **TG1 - Monitoramento de Serviços em Nuvem** será uma **plataforma online** compatível com dispositivos **desktop e mobile**. Entre suas principais funcionalidades, destacam-se:
 
-__*4*. Clientes, usuários e demais envolvidos/impactados:__ 
+- **Monitoramento em tempo real** de consumo de CPU, memória RAM, armazenamento e latência de serviços em nuvem;
+- **Alertas automáticos** sempre que houver anomalias nos serviços monitorados;
+- **Geração de relatórios detalhados**, incluindo históricos de desempenho e métricas;
+- **Interface intuitiva** para que usuários possam configurar e acessar informações de maneira fácil e objetiva;
+- **Recomendações baseadas em IA**, sugerindo otimizações de desempenho e redução de custos.
 
-* **Clientes principais:** Empresas que utilizam cloud computing, times de DevOps, desenvolvedores independentes.
+---
 
-* ** Usuários:** Engenheiros de software, administradores de sistemas e gestores de TI. 
+## 5. Clientes, Usuários e Demais Envolvidos
 
-* **Outros envolvidos:** Provedores de serviços de nuvem. 
+### **Clientes principais:**
+- Empresas que utilizam computação em nuvem para hospedar aplicações e serviços;
+- Times de DevOps e gestores de infraestrutura de TI;
+- Desenvolvedores independentes e startups tecnológicas.
 
-__*5*. Principais critérios de qualidades:__ 
+### **Usuários:**
+- Engenheiros de software e administradores de sistemas;
+- Analistas de infraestrutura e segurança da informação;
+- Pequenos empreendedores que utilizam cloud computing.
 
-* **Disponibilidade:** O sistema deve estar sempre acessível para consulta.
+### **Demais envolvidos:**
+- Provedores de serviços de nuvem (AWS, Binario Cloud, Google Cloud);
+- Equipes de suporte técnico e manutenção do sistema.
 
-* **Escalabilidade:** Suporte a múltiplas aplicações e serviços sem degradação de desempenho.
+---
 
-* **Usabilidade:** Interface intuitiva para facilitar o acesso às métricas.
+## 6. Critérios de Qualidade
 
-* **Notificações eficientes:** Alertas configuráveis e automáticos.
+O desenvolvimento do **TG1** seguirá os seguintes **padrões de qualidade**:
 
-* **Segurança:** Proteção contra acessos não autorizados.
+- **Disponibilidade:** O sistema deve estar acessível 24/7;
+- **Escalabilidade:** Suporte a vários serviços sem comprometer a performance;
+- **Segurança:** Proteção contra acessos não autorizados e vazamento de dados;
+- **Usabilidade:** Interface clara e intuitiva;
+- **Eficiência:** Processamento otimizado para gerar alertas e relatórios em tempo real.
 
+---
 
-__*6*. Casos de uso por ator:__
+## 7. Especificação dos Casos de Uso
 
-* **Usuário:**
-  * Configurar monitoramento do serviço. 
-  * Consultar métricas em tempo real.
-  * Receber alertas de falhas.
-  * Gerar relatórios de desempenho.
+**Casos de uso principais:**
+- Configurar monitoramento de serviços;
+- Consultar métricas em tempo real;
+- Gerar relatórios e análises;
+- Receber alertas automáticos.
 
-* **Sistema de Monitoramento:**
-  * Coletar métricas dos serviços monitorados.
-  * Gerar alertas quando algo der errado ou um limite for ultrapassado.
-  * Armazenar históricos de métricas.
+---
 
-__*7*. Descrição dos Casos de Uso:__
+## 8. Diagrama de Caso de Uso UML
 
-![SI2](https://github.com/user-attachments/assets/04773d36-ccd2-45fd-966e-e5ef50094615)
+![Diagrama de Caso de Uso](https://github.com/user-attachments/assets/228db6d2-5328-4fd4-a471-0a4f018c7ec7)
 
-__*8*. Caso de Uso Crítico:__
+---
 
-   **Descrição:**
-Esse caso de uso permite que o sistema notifique os usuários sempre que uma aplicação monitorada ultrapassar limites críticos, garantindo que problemas sejam resolvidos rapidamente.
-
-
-  **Fluxo Principal:**
-
-1. O sistema coleta métricas da aplicação monitorada.
-2. O sistema compara as métricas com os limites configurados.
-3. Se um valor crítico for detectado, o sistema gera um alerta.
-4. O usuário recebe a notificação por e-mail ou outro canal configurado.
-
-  **Fluxo Alternativo:**
-
-* Se não houver falhas detectadas, o sistema continua monitorando normalmente, sem gerar alertas. 
-
-  **Pré-condições:** 
-
-* O usuário deve ter configurado um serviço para ser monitorado.
-* O sistema deve estar coletando métricas corretamente.
-
-  **Pós-condições:**
-
-* O usuário é informado sobre o problema e pode agir rapidamente.
-
-__*9*. Diagrama de Caso de Uso UML__
-
-![diagramaA](https://github.com/user-attachments/assets/228db6d2-5328-4fd4-a471-0a4f018c7ec7)
-
-
-
-
-
-
-
-
-
-
-
+Esse documento fornece uma base estruturada para o desenvolvimento do **TG1 - Monitoramento de Serviços em Nuvem**. Caso necessite de ajustes ou complementações, estou à disposição! 🚀
