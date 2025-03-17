@@ -8,10 +8,11 @@
 - [[Critérios de Qualidade]](#criterios-de-qualidade)
 - [[Especificação dos Casos de Uso]](#especificacao-dos-casos-de-uso)
 - [[Resumo dos Casos de Uso]](#resumo-dos-casos-de-uso)
+- [[Descrição de 1 Caso de Uso Crítico de Forma Completa]](#Descrição-de-1-Caso-de-Uso-Crítico-de-Forma-Completa)
 - [[Diagrama de Caso de Uso]](#diagrama-de-caso-de-uso)
 
 ---
-
+- [[Resumo dos Casos de Uso]](#resumo-dos-casos-de-uso)
 ## 1. Introdução
 
 O crescimento do uso de **computação em nuvem** tem impulsionado a digitalização de serviços em diversos setores, desde pequenas empresas até corporações globais. No entanto, a complexidade dos sistemas em nuvem também trouxe desafios significativos para o **monitoramento do desempenho, disponibilidade e segurança** das aplicações.
@@ -95,12 +96,59 @@ O desenvolvimento do **TG1** seguirá os seguintes **padrões de qualidade**:
 - Gerar relatórios e análises;
 - Receber alertas automáticos.
 
+![Captura de tela 2025-03-17 030956](https://github.com/user-attachments/assets/a5889c9c-3104-43d7-9499-50d20e5a09f6)
+
+![Captura de tela 2025-03-17 031057](https://github.com/user-attachments/assets/7274c05c-ab6f-4b7a-b4f5-0b0f46aafa4e)
+
+![Captura de tela 2025-03-17 031206](https://github.com/user-attachments/assets/05a3ae3b-2b9c-4f52-9306-a56fccf7bf36)
+
+
+---
+## 8. Resumo dos Casos de Uso
+
+- Configurar Monitoramento de Serviços
+O ator configura os serviços e as métricas que serão monitoradas, garantindo que o sistema esteja constantemente monitorando os aspectos essenciais das aplicações. Ele define quais recursos (CPU, memória, latência) e serviços serão acompanhados.
+
+- Consultar Métricas em Tempo Real
+O ator visualiza as métricas atualizadas em tempo real, como a utilização de CPU, memória e tempo de resposta. Esse caso de uso permite que os usuários acompanhem o status e a performance das aplicações em tempo real.
+
+- Gerar Relatórios e Análises
+O ator gera relatórios detalhados sobre o desempenho das aplicações ao longo do tempo. Esses relatórios podem incluir dados sobre a utilização de recursos, eficiência e histórico de falhas, permitindo análises para otimização contínua.
+
+- Receber Alertas Automáticos
+O sistema envia alertas automáticos ao ator caso algum serviço ou métrica ultrapasse os limites definidos. Isso permite que ações corretivas sejam tomadas rapidamente para evitar falhas ou quedas no desempenho da aplicação.
 ---
 
-## 8. Diagrama de Caso de Uso UML
+## 9. Descrição de 1 Caso de Uso Crítico de Forma Completa
+
+   **Descrição:**
+Esse caso de uso permite que o sistema notifique os usuários sempre que uma aplicação monitorada ultrapassar limites críticos, garantindo que problemas sejam resolvidos rapidamente.
+
+
+  **Fluxo Principal:**
+
+1. O sistema coleta métricas da aplicação monitorada.
+2. O sistema compara as métricas com os limites configurados.
+3. Se um valor crítico for detectado, o sistema gera um alerta.
+4. O usuário recebe a notificação por e-mail ou outro canal configurado.
+
+  **Fluxo Alternativo:**
+
+* Se não houver falhas detectadas, o sistema continua monitorando normalmente, sem gerar alertas. 
+
+  **Pré-condições:** 
+
+* O usuário deve ter configurado um serviço para ser monitorado.
+* O sistema deve estar coletando métricas corretamente.
+
+  **Pós-condições:**
+
+* O usuário é informado sobre o problema e pode agir rapidamente
+
+
+## 10. Diagrama de Caso de Uso UML
 
 ![Diagrama de Caso de Uso](https://github.com/user-attachments/assets/228db6d2-5328-4fd4-a471-0a4f018c7ec7)
 
 ---
 
-Esse documento fornece uma base estruturada para o desenvolvimento do **TG1 - Monitoramento de Serviços em Nuvem**. Caso necessite de ajustes ou complementações, estou à disposição! 🚀
