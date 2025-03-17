@@ -17,7 +17,6 @@
 ---
 ### TG2 - Modelagem de negócio e prototipação
 ---
-- [[Introdução]](#introducao)
 - [[Modelagem de Domínio]](#Modelagem-de-Domínio)
 - [[Diagrama de Domínio]](#Diagrama-de-Domínio)
 - [[Padrões de Análise na Modelagem]](#Padrões-de-Análise-na-Modelagem)
@@ -164,4 +163,104 @@ Esse caso de uso permite que o sistema notifique os usuários sempre que uma apl
 
 
 ---
+## 11. Modelagem de Domínio
+
+---
+## 12. Diagrama de Domínio
+
+![diagrama_classes_monitoramento_detalhado](https://github.com/user-attachments/assets/808dda32-de6b-48b4-8c26-9ef902e446a1)
+---
+## 13. Padrões de Análise na Modelagem
+
+Os padrões de análise na modelagem ajudam a transformar requisitos do sistema em um modelo de domínio consistente e bem estruturado. Vamos detalhar três padrões usados para análise:
+
+**1. Listas de Categorias**
+
+- Serviço: Representa as aplicações ou processos que estão sendo monitorados na nuvem.
+- Usuário: Quem interage com o sistema, como administradores, desenvolvedores e analistas.
+- Recurso Computacional: Os recursos da infraestrutura de nuvem, como CPU, memória RAM, armazenamento, que são monitorados em tempo real.
+- Alerta: Notificações geradas quando algum limite ou anomalia é detectada no desempenho ou consumo de recursos.
+
+**2. Análise de Frases Nominais**
+
+- Monitoramento: Pode incluir atributos como tipo de recurso (CPU, memória), status (ativo, inativo), intervalo de verificação (ex: a cada 5 minutos).
+- Relatório: Atributos como período de tempo (ex: diário, semanal), métricas coletadas (ex: uso de CPU, latência), tipo de relatório (desempenho, alertas).
+- Configuração: Atributos que permitem personalizar o sistema, como limites de alertas (ex: 90% de uso de CPU) e frequência de monitoramento (ex: 1 minuto).
+
+**3. Reuso de Modelos Existentes**
+
+- Modelo de Serviço: Servir de base para a representação das aplicações na nuvem.
+- Modelo de Alertas: Que pode incluir integrações com sistemas de notificação (e-mail, SMS) e categorização de alertas (baixo, médio, alto).
+- Modelo de Histórico de Métricas: Manter um histórico de desempenho e recursos para permitir análises futuras e tendências.
+
+---
+
+## 14. Análise das Classes e Atributos
+
+**Classe: Usuário**
+**Atributos:**
+
+- ID (identificador único do usuário)
+- Nome (nome completo)
+- Email (para notificações e login)
+- Senha (para autenticação)
+- Função (exemplo: administrador, desenvolvedor, analista)
+Descrição: O usuário é qualquer pessoa que interaja com o sistema. Ele pode ser um administrador, que configura o sistema, ou um desenvolvedor que monitora os recursos.
+
+**Classe: Serviço**
+**Atributos:**
+
+- ID (identificador único do serviço)
+- Nome (nome do serviço monitorado)
+- Status (ativo, inativo)
+- Data de Criação (quando o serviço foi configurado no sistema)
+- Tipo (exemplo: aplicação web, banco de dados)
+Descrição: Representa os serviços em nuvem que estão sendo monitorados. Cada serviço pode ter um status e ser associado a recursos computacionais.
+
+**Classe: Recurso Computacional**
+**Atributos:**
+
+- ID (identificador único do recurso)
+- Tipo (CPU, memória, armazenamento)
+- Valor Atual (percentual de utilização)
+- Limite (limite máximo para alerta)
+-Descrição: Representa os recursos que são monitorados para verificar se estão dentro dos parâmetros normais de desempenho (ex: uso de CPU ou memória).
+
+**Classe: Alerta**
+**Atributos:**
+
+- ID (identificador único do alerta)
+- Tipo (exemplo: alto uso de CPU, falha de rede)
+- Mensagem (descrição do que está acontecendo)
+- Data de Geração (momento em que o alerta foi disparado)
+- Descrição: Cada alerta é disparado quando um parâmetro monitorado atinge um limite crítico. Esse alerta pode ser enviado por e-mail, SMS ou apresentado no painel do usuário.
+
+**Classe: Relatório**
+**Atributos:**
+
+- ID (identificador único do relatório)
+- Período (ex: diário, semanal)
+- Métricas (dados coletados, como uso de CPU, latência)
+- Tipo de Relatório (desempenho, alertas)
+- Data de Geração (quando o relatório foi criado)
+- Descrição: Relatórios são gerados para análise histórica e para acompanhar a performance dos serviços ao longo do tempo.
+---
+
+## 15. Análise dos Relacionamentos
+
+**1. Usuário Serviço:**
+Relacionamento: Um usuário pode monitorar vários serviços, e cada serviço pode ser monitorado por vários usuários (relacionamento m:n).
+Exemplo: O administrador pode monitorar todos os serviços de uma empresa, enquanto um desenvolvedor pode monitorar apenas um serviço específico.
+
+**2. Serviço Recurso Computacional:**
+Relacionamento: Um serviço pode ter vários recursos computacionais associados (CPU, memória, etc.), mas cada recurso pertence a um único serviço (relacionamento 1:n).
+Exemplo: O serviço de um servidor web pode ter associados recursos como CPU e memória, enquanto um banco de dados pode ter armazenamento como recurso.
+
+**3. Serviço Alerta:**
+Relacionamento: Um serviço pode gerar múltiplos alertas ao longo do tempo (relacionamento 1:n).
+Exemplo: Se um serviço atingir um limite crítico de memória ou CPU, um alerta será gerado, e ele poderá ser monitorado pelo usuário.
+
+**4. Usuário Relatório:**
+Relacionamento: Um usuário pode gerar múltiplos relatórios, mas cada relatório é gerado para um usuário específico (relacionamento 1:n).
+Exemplo: O administrador pode solicitar relatórios diários para todos os serviços ou específicos para algum serviço monitorado.
 
