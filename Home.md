@@ -173,8 +173,6 @@ A modelagem visa garantir a integração eficiente entre os processos, facilitan
 ---
 ## 13. Padrões de Análise na Modelagem
 
-Os padrões de análise na modelagem ajudam a transformar requisitos do sistema em um modelo de domínio consistente e bem estruturado. Vamos detalhar três padrões usados para análise:
-
 **1. Listas de Categorias**
 
 - Serviço: Representa as aplicações ou processos que estão sendo monitorados na nuvem.
