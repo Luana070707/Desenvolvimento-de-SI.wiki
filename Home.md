@@ -23,6 +23,13 @@
 - [[Análise das Classes e Atributos]](#Análise-das-Classes-e-Atributos)
 - [[Análise dos Relacionamentos]](#Análise-dos-Relacionamentos)
 - [[Prototipação]](#Prototipação)
+---
+### TG3 - Levantamento e especificação de requisitos
+---
+- [[Requisitos e Regras de Negócio]](#Requisitos-e-Regras-de-Negócio)
+- [[Requisitos Funcionais]](#Requisitos-Funcionais)
+- [[Requisitos Não Funcionais]](#Requisitos-Não-Funcionais)
+- [[Regras de Negócio]](#Regras-de-Negócio)
 
 ## 1. Introdução
 
