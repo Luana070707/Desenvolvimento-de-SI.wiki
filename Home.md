@@ -27,6 +27,7 @@
 ### TG3 - Levantamento e especificação de requisitos
 ---
 - [[Requisitos e Regras de Negócio]](#Requisitos-e-Regras-de-Negócio)
+- [[Especificação Suplementar]](#Especificação-Suplementar)
 - [[Requisitos Funcionais]](#Requisitos-Funcionais)
 - [[Requisitos Não Funcionais]](#Requisitos-Não-Funcionais)
 - [[Regras de Negócio]](#Regras-de-Negócio)
@@ -292,6 +293,50 @@ Exemplo: O administrador pode solicitar relatórios diários para todos os servi
 - Classificação dos requisitos em funcionais, não funcionais e regras de negócio.
 ---
 ## 18. Especificação  Suplementar: 
+![Captura de tela 2025-03-30 230358](https://github.com/user-attachments/assets/1f0ad587-1a7f-40ed-8d91-9f3ae796ecae)
+---
+## Introdução: 
+
+Este documento reúne todos os requisitos do sistema de Monitoramento de Serviços Cloud que não foram detalhados nos casos de uso.
+
+---
+## Segurança: 
+- Todo acesso ao sistema requer autenticação por meio de credenciais seguras.
+- O sistema deve suportar autenticação para administradores e usuários privilegiados.
+- As senhas devem seguir um padrão de segurança robusto (mínimo de 12 caracteres, incluindo letras, números e caracteres especiais).
+- Logs de auditoria devem ser armazenados por pelo menos 6 meses e estarem acessíveis para revisão.
+- Conexões devem ser protegidas com criptografia. 
+---
+
+## Usabilidade: 
+
+## Fatores Humanos
+- A interface deve ser responsiva, garantindo uma boa experiência em diferentes dispositivos 
+- As cores utilizadas na interface devem atender a padrões de acessibilidade, evitando combinações que dificultem a leitura.
+- Alertas e notificações devem ser apresentados de forma clara, com opções de personalização de recebimento.
+
+## Facilidade de Uso
+- Os dashboards e relatórios devem ser intuitivos e de fácil configuração pelo usuário.
+- O sistema deve permitir a personalização de alertas de monitoramento com base em métricas predefinidas.
+- O tempo de resposta das interfaces deve ser inferior a 2 segundos para a maioria das operações usuais.
+---
+## Confiabilidade
+
+## Facilidade de Recuperação
+- Em caso de falha de comunicação com provedores cloud, o sistema deve armazenar os dados temporariamente e reprocessar quando a conexão for restabelecida.
+- Deve haver suporte a redundância de servidores para garantir a disponibilidade dos serviços monitorados.
+- Logs de falhas devem ser registrados e disponibilizados para análise por administradores.
+---
+## Desempenho
+- O sistema deve ser capaz de processar e exibir métricas de monitoramento em tempo real com um atraso máximo de 5 segundos.
+- As consultas e visualizações de dados históricos devem ser carregadas em no máximo 3 segundos.
+- O tempo médio de envio de alertas deve ser inferior a 1 minuto após a detecção de um problema.
+---
+## Escalabilidade
+- O sistema deve suportar um crescimento de 30% na quantidade de serviços monitorados sem degradação perceptível de desempenho.
+- A arquitetura deve permitir a adição de novos módulos de monitoramento sem impactar a operação corrente.
+- Deve suportar integração com APIs de terceiros, permitindo expansão conforme necessidade.
+---
 
 ---
 ## 19. Requisitos Funcionais: 
@@ -377,6 +422,16 @@ Os requisitos não funcionais descrevem como o sistema deve operar característi
 - O armazenamento de dados deve ser realizado em servidores seguros e com conformidade com padrões de segurança. 
 ---
 ## 21. Regras de Negócio: 
+
+![Captura de tela 2025-03-30 224407](https://github.com/user-attachments/assets/44deedc1-89ab-4e27-b4d9-7b611d6143f1)
+![Captura de tela 2025-03-30 224601](https://github.com/user-attachments/assets/35c3a9cb-fdbc-443f-a225-fded4a729899)
+![Captura de tela 2025-03-30 224931](https://github.com/user-attachments/assets/85dbb38f-abde-4725-b692-fcf2c9c4f882)
+![Captura de tela 2025-03-30 225044](https://github.com/user-attachments/assets/946b8a61-0f0c-400f-84d8-b5efefbeb228)
+---
+
+
+
+
 
 
 
