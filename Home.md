@@ -284,6 +284,108 @@ Exemplo: O administrador pode solicitar relatórios diários para todos os servi
  
 ![Peach Minimalist New Stock Online Notebook Mockup Instagram Post](https://github.com/user-attachments/assets/be46dd26-1d8e-4013-b2af-982bc44f8630)
 ---
+## 17. Levantamento de Requisitos
+
+- O levantamento de requisitos foi realizado com base no projeto, incluindo o cenário de negócio, concepção do sistema e modelagem de domínio. Além disso, foi feita uma coleta , garantindo que os principais requisitos fossem identificados e documentados de forma alinhada às necessidades do sistema.
+
+**Metodologia Utilizada:**
+- Classificação dos requisitos em funcionais, não funcionais e regras de negócio.
+---
+## 18. Especificação  Suplementar: 
+
+---
+## 19. Requisitos Funcionais: 
+Os requisitos funcionais definem as principais funcionalidades que o sistema deve oferecer para atender às necessidades dos usuários.
+
+**1. Cadastro de Usuário**
+- O sistema deve permitir que novos usuários realizem cadastro fornecendo nome, e-mail e senha.
+- O sistema deve validar os dados informados antes de concluir o cadastro.
+- O usuário deve receber um e-mail de confirmação após o cadastro.
+
+**2. Autenticação e Controle de Acesso**
+- O sistema deve permitir que usuários façam login com e-mail e senha.
+- O sistema deve validar as credenciais e autenticar o usuário.
+- Caso as credenciais estejam incorretas, o sistema deve exibir uma mensagem de erro e permitir novas tentativas.
+- O sistema deve permitir a redefinição de senha através do e-mail cadastrado.
+
+**3. Configuração do Monitoramento**
+- O sistema deve permitir que o usuário cadastre serviços que deseja monitorar (exemplo: servidores, bancos de dados, aplicações web).
+- O usuário deve poder definir os recursos computacionais a serem monitorados, como CPU, memória RAM, armazenamento. 
+- O usuário deve configurar limites críticos para cada métrica monitorada.
+
+**4. Coleta e Exibição de Métricas**
+- O sistema deve coletar métricas em tempo real sobre os serviços monitorados.
+- As métricas devem ser exibidas em um painel de controle com gráficos e indicadores de desempenho.
+- O usuário deve poder visualizar métricas filtradas por período (tempo real, últimas 24 horas, última semana, último mês).
+
+**5. Alertas e Notificações**
+- O sistema deve gerar alertas automáticos sempre que uma métrica ultrapassar o limite configurado.
+- O usuário deve receber notificações via e-mail, SMS ou outra integração configurada.
+- O sistema deve registrar um histórico de alertas para análise posterior.
+
+**6. Geração de Relatórios**
+- O sistema deve permitir que o usuário gere relatórios sobre o desempenho dos serviços monitorados.
+- Os relatórios devem incluir estatísticas sobre o uso de CPU, memória, armazenamento e tempo de resposta.
+- O usuário deve poder exportar os relatórios em formatos como o PDF.
+
+**7. Sugestões de Otimização**
+- O sistema deve fornecer recomendações baseadas em inteligência artificial para otimização de recursos.
+- As sugestões podem incluir redução de consumo de CPU/memória, escalonamento de infraestrutura e alertas. 
+
+**8. Gestão de Usuários e Permissões**
+- O sistema deve permitir que um usuário administrador crie contas para membros da equipe.
+- O sistema deve oferecer diferentes níveis de acesso (exemplo: administrador, operador, visualizador).
+- O administrador pode gerenciar permissões de cada usuário dentro da plataforma.
+---
+## 20. Requisitos Não Funcionais:
+Os requisitos não funcionais descrevem como o sistema deve operar características essenciais para sua qualidade e operação, mas que não são funcionalidades diretas.
+
+**1. Desempenho e Escalabilidade**
+- O sistema deve ser capaz de processar e exibir métricas em tempo real sem impactar a performance do monitoramento.
+- O sistema deve suportar um grande volume de serviços monitorados simultaneamente.
+- A arquitetura do sistema deve permitir a escalabilidade para lidar com um aumento no número de usuários e serviços monitorados.
+
+
+**2. Disponibilidade e Confiabilidade**
+- O sistema deve estar disponível 24/7, garantindo um tempo de atividade de pelo menos 99,9%.
+- O sistema deve ter mecanismos e redundância para evitar falhas críticas.
+- Em caso de falha, o sistema deve ser restaurado automaticamente dentro de um período de 5 minutos.
+
+**3. Segurança e Controle de Acesso**
+- O sistema deve utilizar autenticação segura com criptografia de senhas e suporte a autenticação de dois fatores.
+- Os dados dos usuários e serviços monitorados devem ser armazenados com criptografia para garantir a privacidade.
+- O sistema deve oferecer um controle de permissões baseado em papéis, garantindo que apenas usuários autorizados acessem determinadas funções.
+- Todas as ações críticas no sistema devem ser registradas em um log de auditoria.
+
+**4. Compatibilidade e Integração**
+- O sistema deve ser compatível com os principais navegadores web.
+- O sistema deve oferecer APIs para integração com ferramentas de terceiros, como Microsoft Teams e plataformas de cloud.
+- O sistema deve suportar notificações por e-mail, SMS para alertas.
+
+**5. Usabilidade e Experiência do Usuário**
+- A interface do sistema deve ser intuitiva e de fácil uso, seguindo princípios de UX moderno.
+- O usuário deve conseguir configurar o monitoramento sem necessidade de conhecimento técnico avançado.
+- O sistema deve fornecer feedback visual claro para alertas, gráficos e relatórios.
+
+**6. Manutenções e Atualizações**
+- O sistema deve ser modular para facilitar futuras manutenções e atualizações sem afetar seu funcionamento.
+- As atualizações devem ser aplicadas sem necessidade de interrupção dos serviços monitorados.
+- O código-fonte deve seguir boas práticas de desenvolvimento e versionamento para garantir sua sustentabilidade.
+
+**7. Conformidade e Regulações**
+- O sistema deve seguir as normas de proteção de dados, como LGPD (Lei Geral de Proteção de Dados) e GDPR (General Data Protection Regulation).
+- O armazenamento de dados deve ser realizado em servidores seguros e com conformidade com padrões de segurança. 
+---
+## 21. Regras de Negócio: 
+
+
+
+
+
+
+
+
+
 
 
 
