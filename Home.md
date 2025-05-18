@@ -31,7 +31,18 @@
 - [[Requisitos Funcionais]](#Requisitos-Funcionais)
 - [[Requisitos Não Funcionais]](#Requisitos-Não-Funcionais)
 - [[Regras de Negócio]](#Regras-de-Negócio)
-
+---
+### TG4 - Modelos de interação com aplicação de padrões GRASP
+---
+- [[Diagrama de Sequência]](#Diagrama-de-Sequência)
+- [[Padrões GRASP utilizados no Diagrama]](#Padrões-GRASP-utilizados-no-Diagrama)
+- [[Criador]](#Criador)
+- [[Especialista na Informação]](#Especialista-na-Informação)
+- [[Acoplamento Baixo]](#Acoplamento-Baixo)
+- [[Controlador]](#Controlador)
+- [[Coesão Alta]](#Coesão-Alta)
+- [[Fabricação]](#Fabricação)
+- [[Indireção]](#Indireção)
 ## 1. Introdução
 
 O crescimento do uso de **computação em nuvem** tem impulsionado a digitalização de serviços em diversos setores, desde pequenas empresas até corporações globais. No entanto, a complexidade dos sistemas em nuvem também trouxe desafios significativos para o **monitoramento do desempenho, disponibilidade e segurança** das aplicações.
@@ -428,6 +439,7 @@ Os requisitos não funcionais descrevem como o sistema deve operar característi
 ![Captura de tela 2025-03-30 224931](https://github.com/user-attachments/assets/85dbb38f-abde-4725-b692-fcf2c9c4f882)
 ![Captura de tela 2025-03-30 225044](https://github.com/user-attachments/assets/946b8a61-0f0c-400f-84d8-b5efefbeb228)
 ---
+## 22. Diagrama de Sequência: 
 
 
 
