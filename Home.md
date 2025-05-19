@@ -440,6 +440,9 @@ Os requisitos não funcionais descrevem como o sistema deve operar característi
 ![Captura de tela 2025-03-30 225044](https://github.com/user-attachments/assets/946b8a61-0f0c-400f-84d8-b5efefbeb228)
 ---
 ## 22. Diagrama de Sequência: 
+![download](https://github.com/user-attachments/assets/13103097-5c79-4c1e-8ceb-80710a8eb06c)
+
+---
 
 
 
