@@ -441,9 +441,76 @@ Os requisitos não funcionais descrevem como o sistema deve operar característi
 ---
 ## 22. Diagrama de Sequência: 
 ![download](https://github.com/user-attachments/assets/13103097-5c79-4c1e-8ceb-80710a8eb06c)
+---
+## 23. Padrões GRASP utilizados no Diagrama – Gestão de Despesas:
+
+General responsibility assignment software patterns - GRASP, consiste em diretrizes para atribuir responsabilidade a classes e objetos em projeto orientado a objetos à medida que este evolui. Os padrões GRASP respondem a algum problema e são um apoio para aplicar o racícinio de projeto de uma maneira metódica, racional e explicável são aplicados enquanto os diagramas de interação UML são feitos e também na etapa de codificação.
 
 ---
+## Criador: 
 
+**Classe:** ```ControladorMonitoramento```
+
+**Situação:** No diagrama de sequência, ```ControladorMonitoramento``` é responsável por criar uma nova instância de Alerta após a verificação das métricas coletadas.
+
+**Justificativa:**
+O padrão Criador atribui a responsabilidade de criação à classe que tem uma forte associação com o objeto a ser criado. Como ```ControladorMonitoramento``` é o responsável por analisar métricas e acionar alertas, faz sentido que ele também crie as instâncias de Alerta quando necessário, garantindo coesão e integridade no processo.
+
+
+## Especialista na Informação: 
+
+**Classes:** ```AnalisadorMetrica```, ```RecolhedorMetrica```, ```RepositorioAlertas```
+
+**Situação:** Cada classe lida com dados que conhece profundamente, por exemplo, ```AnalisadorMetrica``` sabe avaliar limites críticos; ```RepositorioAlertas``` sabe armazenar notificações.
+
+**Justificativa:**
+O padrão **Especialista** orienta que a responsabilidade seja atribuída à classe com a informação necessária para a tarefa. Assim, o sistema mantém um design claro e orientado à responsabilidade.
+
+
+## Acoplamento Baixo: 
+
+**Situação:** O ```ControladorMonitoramento``` coordena o processo de forma centralizada, mas sem que as classes dependam diretamente umas das outras.
+
+**Justificativa:**
+O acoplamento baixo facilita a manutenção e evolução do sistema. A separação entre ```AnalisadorMetrica```, ```RepositorioAlertas``` e ```InterfaceUsuario``` permite alterações internas em uma classe sem impacto direto nas demais.
+
+
+##  Controlador: 
+
+**Classe:** ```ControladorMonitoramento```
+
+**Situação:** Recebe comandos da interface (exemplo: iniciar monitoramento, configurar alertas) e orquestra as interações entre os módulos.
+
+**Justificativa:**
+O padrão Controlador recomenda que o controle do fluxo principal de um caso de uso esteja centralizado. Neste sistema, ```ControladorMonitoramento``` assume este papel, promovendo clareza na separação entre lógica de interface e lógica de aplicação.
+
+
+## Coesão Alta:
+
+**Situação:** Cada classe executa tarefas diretamente relacionadas ao seu objetivo a coleta, análise ou gestão de alertas.
+
+**Justificativa:**
+A coesão alta torna o sistema mais compreensível e menos propenso a erros. Por exemplo, ```RecolhedorMetrica``` trata apenas da aquisição de métricas; ```AnalisadorMetrica```, da análise, e assim por diante.
+
+
+## Fabricação: 
+
+**Classes:** ```AnalisadorMetrica```, ```RepositorioAlertas```
+
+**Situação:** São classes auxiliares criadas para suportar funcionalidades como análise e persistência, mesmo sem representação direta no domínio.
+
+**Justificativa:**
+Este padrão recomenda a criação de classes utilitárias quando não há uma entidade de domínio apropriada. Isso ajuda a manter o domínio limpo e o sistema bem organizado.
+
+
+## Indireção: 
+
+**Classe:** ```ControladorMonitoramento```
+
+**Situação:** Atua como intermediário entre a interface e os módulos internos do sistema.
+
+**Justificativa:**
+O padrão Indireção ajuda a reduzir o acoplamento entre componentes. Ao centralizar as interações, o ```ControladorMonitoramento``` facilita a manutenção e permite alterações internas sem afetar a interface.
 
 
 
