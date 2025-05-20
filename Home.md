@@ -442,7 +442,7 @@ Os requisitos não funcionais descrevem como o sistema deve operar característi
 ## 22. Diagrama de Sequência: 
 ![download](https://github.com/user-attachments/assets/13103097-5c79-4c1e-8ceb-80710a8eb06c)
 ---
-## 23. Padrões GRASP utilizados no Diagrama – Gestão de Despesas:
+## 23. Padrões GRASP utilizados no Diagrama – Monitoramento de Serviços em Nuvem:
 
 General responsibility assignment software patterns - GRASP, consiste em diretrizes para atribuir responsabilidade a classes e objetos em projeto orientado a objetos à medida que este evolui. Os padrões GRASP respondem a algum problema e são um apoio para aplicar o racícinio de projeto de uma maneira metódica, racional e explicável são aplicados enquanto os diagramas de interação UML são feitos e também na etapa de codificação.
 
