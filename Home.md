@@ -43,6 +43,11 @@
 - [[Coesão Alta]](#Coesão-Alta)
 - [[Fabricação]](#Fabricação)
 - [[Indireção]](#Indireção)
+---
+### TG5 - Modularização - Diagrama de componentes
+---
+- [[Diagrama de Componentes]](#Diagrama-de-Componentes)
+- [[Descrição do Diagrama]](#Descrição-do-Diagrama)
 ## 1. Introdução
 
 O crescimento do uso de **computação em nuvem** tem impulsionado a digitalização de serviços em diversos setores, desde pequenas empresas até corporações globais. No entanto, a complexidade dos sistemas em nuvem também trouxe desafios significativos para o **monitoramento do desempenho, disponibilidade e segurança** das aplicações.
