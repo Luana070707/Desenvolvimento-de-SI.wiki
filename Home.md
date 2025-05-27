@@ -515,14 +515,46 @@ Este padrão recomenda a criação de classes utilitárias quando não há uma e
 **Situação:** Atua como intermediário entre a interface e os módulos internos do sistema.
 
 **Justificativa:**
+
 O padrão Indireção ajuda a reduzir o acoplamento entre componentes. Ao centralizar as interações, o ```ControladorMonitoramento``` facilita a manutenção e permite alterações internas sem afetar a interface.
+
 ---
+
 ## Diagrama de componentes: 
  
 ![dds](https://github.com/user-attachments/assets/f7bc5558-18ec-482d-b43f-65890754e710)
+---
+
+## SGBD e Autenticador:
+
+O Autenticador tem a função de garantir que apenas usuários autorizados sejam administradores, analistas ou clientes possam acessar o sistema de monitoramento. Ele realiza a verificação das credenciais diretamente no SGBD, assegurando a segurança, a privacidade e a integridade dos dados sensíveis. Essa conexão é essencial para proteger o sistema contra acessos não autorizados, garantindo que apenas usuários legítimos possam consultar os dados dos serviços monitorados.
 
 
+## SGBD e Coletor de Métricas: 
 
+O SGBD é essencial para o Coletor de Métricas, pois armazena de forma segura todos os dados coletados dos serviços em nuvem, como uso de CPU, memória, armazenamento, latência, disponibilidade e outros indicadores de desempenho. A interação entre esses dois componentes permite que o Coletor de Métricas registre e atualize constantemente as informações, mantendo o histórico dos dados e possibilitando análises precisas sobre a saúde dos serviços.
+
+## SGBD e Gerador de Relatórios: 
+
+O Gerador de Relatórios depende diretamente do SGBD para acessar os dados coletados e gerar análises detalhadas, como disponibilidade dos serviços, tempo médio de resposta, quantidade de incidentes e padrões de uso. Essa interação garante que os relatórios sejam precisos, atualizados e que forneçam informações relevantes para tomadas de decisão, auditorias ou melhoria contínua dos serviços monitorados.
+
+## Coletor de Métricas e Gerenciador de Alertas: 
+
+A conexão entre o Coletor de Métricas e o Gerenciador de Alertas é fundamental para a detecção proativa de problemas. Assim que o Coletor identifica métricas fora dos parâmetros aceitáveis como queda de disponibilidade, alto uso de CPU ou erros constantes, essas informações são repassadas ao Gerenciador de Alertas. Este, por sua vez, é responsável por disparar notificações automáticas via e-mail, SMS ou sistemas integrados, garantindo uma resposta rápida aos incidentes.
+
+## Coletor de Métricas e Gerador de Estratégias (Recomendações): 
+
+A integração entre o Coletor de Métricas e o Gerador de Estratégias permite que o sistema, além de monitorar, ofereça recomendações inteligentes para otimização dos serviços em nuvem. Por exemplo, ao identificar picos constantes de uso de CPU, o sistema pode sugerir o redimensionamento de instâncias, adoção de balanceadores de carga ou escalabilidade automática, ajudando na redução de custos e na melhoria da performance.
+
+## Gerador de Estratégias e Gerador de Conteúdo Extra: 
+
+O Gerador de Estratégias, ao identificar gargalos ou padrões de comportamento nos serviços monitorados, se conecta ao Gerador de Conteúdo Extra para fornecer materiais educativos e orientativos. Isso inclui boas práticas de arquitetura em nuvem, guias sobre otimização de custos, segurança, escalabilidade e artigos que ajudam os usuários a tomar decisões mais embasadas sobre seus ambientes cloud.
+
+## Gerador de Relatórios e Gerador de Dashboard: 
+
+A interação entre o Gerador de Relatórios e o Gerador de Dashboard é essencial para transformar dados analíticos em visualizações claras e acessíveis. Enquanto o Gerador de Relatórios consolida dados e análises detalhadas, o Gerador de Dashboard apresenta esses resultados por meio de gráficos, indicadores e painéis interativos. Isso facilita o acompanhamento em tempo real da saúde dos serviços, possibilitando uma gestão visual e intuitiva do ambiente monitorado.
+
+---
 
 
 
