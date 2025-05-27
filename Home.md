@@ -516,6 +516,12 @@ Este padrão recomenda a criação de classes utilitárias quando não há uma e
 
 **Justificativa:**
 O padrão Indireção ajuda a reduzir o acoplamento entre componentes. Ao centralizar as interações, o ```ControladorMonitoramento``` facilita a manutenção e permite alterações internas sem afetar a interface.
+---
+## Diagrama de componentes: 
+ 
+![dds](https://github.com/user-attachments/assets/f7bc5558-18ec-482d-b43f-65890754e710)
+
+
 
 
 
